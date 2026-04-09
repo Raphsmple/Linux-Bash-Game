@@ -1,0 +1,30 @@
+#!/bin/bash
+
+# === Mots du jeu du Pendu ===
+declare -a MOTS=(
+    "ordinateur"
+    "programmation"
+    "javascript"
+    "python"
+    "développeur"
+    "algorithme"
+    "variable"
+    "fonction"
+    "terminal"
+    "shell"
+    "scripting"
+    "linux"
+    "windows"
+    "apple"
+    "internet"
+    "serveur"
+    "client"
+    "base de donnees"
+    "securite"
+    "encryption"
+    "password"
+    "utilisateur"
+    "administrateur"
+    "systeme"
+    "reseau"
+)
